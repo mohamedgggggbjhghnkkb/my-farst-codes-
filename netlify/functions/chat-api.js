@@ -6,12 +6,12 @@
 const TIMEOUT_MS = 8500; 
 const ALLOWED_ORIGIN = '*';
 
-// 🔑 ضع مفاتيحك السيادية هنا مباشرة (بين علامات التنصيص)
-const GOOGLE_API_KEY = "ضع_مفتاح_جوجل_هنا";
-const GROQ_API_KEY = "ضع_مفتاح_جروق_هنا";
-const OPENAI_API_KEY = "ضع_مفتاح_اوبن_اي_اي_هنا";
-const REPLICATE_API_TOKEN = "ضع_مفتاح_ريبليكيت_هنا";
-const OPENROUTER_API_KEY = "ضع_مفتاح_اوبن_راوتر_هنا";
+// 🔑 جلب المفاتيح تلقائياً من إعدادات Netlify (Environment Variables)
+const GOOGLE_API_KEY = process.env.GOOGLE_API_KEY || "ضع_مفتاح_جوجل_هنا";
+const GROQ_API_KEY = process.env.GROQ_API_KEY || "ضع_مفتاح_جروق_هنا";
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY || "ضع_مفتاح_اوبن_اي_اي_هنا";
+const REPLICATE_API_TOKEN = process.env.REPLICATE_API_TOKEN || "ضع_مفتاح_ريبليكيت_هنا";
+const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY || "ضع_مفتاح_اوبن_راوتر_هنا";
 
 const AI_MODELS = {
   'g_15_flash': 'gemini-1.5-flash', 'g_15_pro': 'gemini-1.5-pro',
